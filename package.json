@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "lombokserde": "^0.1.0"
+  }
+}
